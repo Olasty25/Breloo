@@ -11,6 +11,8 @@ I designed it to have a cool product who's parts I can order in china, then asse
 FRONT OF THE BOARD
 
 <img width="638" height="501" alt="Zrzut ekranu 2026-12-25 224601" src="https://github.com/user-attachments/assets/98596b00-8c2a-41d0-b76d-3943cabcc215" />
+
+
 BACK OF THE BOARD
 
 <img width="486" height="493" alt="Zrzut ekranu 2026-12-25 224621" src="https://github.com/user-attachments/assets/2abdf91d-3081-4998-a83c-411cc3eeee05" />
