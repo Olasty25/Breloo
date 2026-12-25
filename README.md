@@ -17,7 +17,10 @@ BACK OF THE BOARD
 
 <img width="486" height="493" alt="Zrzut ekranu 2026-12-25 224621" src="https://github.com/user-attachments/assets/2abdf91d-3081-4998-a83c-411cc3eeee05" />
 
+
+
 1st BOARD PROTOTYPE
+
 <img width="738" height="1600" alt="WhatsApp Image 2026-12-25 at 23 18 35" src="https://github.com/user-attachments/assets/bbd52722-bede-4b40-82c8-2b8bb2969fad" />
 
 
