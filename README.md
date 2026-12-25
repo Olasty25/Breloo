@@ -1,6 +1,5 @@
-# Breloo — a round video keychain
-
-A Ø40 mm keychain that plays actual video. A 1.28" round GC9A01 LCD on the front,
+# Breloo-a round video keychain
+-> A Ø40 mm keychain that plays actual video. A 1.28" round GC9A01 LCD on the front,
 an ESP32-S3 and a microSD slot on the back, a 3.7 V LiPo and USB-C charging.
 Drop MP4-derived frames on the card, clip it to your keys, and it loops video in
 your pocket.
@@ -11,7 +10,7 @@ first board with a fine-pitch FPC connector.
 ![PCB top](images/Breloo-PCB-TOP.png)
 ![PCB bottom](images/Breloo-PCB-BOTTOM.png)
 
-## What it does
+What it does
 
 - Plays video and images from a microSD card on a 240×240 round IPS display
 - Charges over USB-C, runs from a 400 mAh LiPo
